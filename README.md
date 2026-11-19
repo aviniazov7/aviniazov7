@@ -31,19 +31,20 @@ and ship LLM features behind secure serverless backends.
 <table>
 <tr>
 <td colspan="2" valign="top">
-<h3>🤖 Crypto Trading Journal</h3>
-<em>private, live</em>
+<h3>🤖 <a href="https://github.com/aviniazov7/TradeOS">TradeOS</a> · Crypto Trading Journal</h3>
+<em>public, live</em>
 <br><br>
-Trading journal and analytics platform, with 8 LLM-powered features served through a Cloudflare Worker (rate limits, quotas, circuit breaker, XSS-safe output)
+Trading journal and analytics platform with auto-sync from major crypto exchanges, backtesting, risk management, and 8 LLM-powered features served through a Cloudflare Worker (rate limits, quotas, circuit breaker, XSS-safe output)
 <br><br>
 <strong>Stack:</strong><br>
-<img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" />
-<img alt="Firebase" src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&amp;logo=firebase&amp;logoColor=black" />
-<img alt="Cloudflare Workers" src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=white" />
+<img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img alt="Firebase" src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+<img alt="Cloudflare Workers" src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
 <img alt="Groq" src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
-<img alt="Gemini" src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" />
+<img alt="Gemini" src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
 <br><br>
-<a href="https://tradeoslive.web.app"><img alt="Live demo" src="https://img.shields.io/badge/Live_demo-0A84FF?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a>
+<a href="https://tradeoslive.web.app"><img alt="Live demo" src="https://img.shields.io/badge/Live_demo-0A84FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://github.com/aviniazov7/TradeOS"><img alt="Source code" src="https://img.shields.io/badge/Source_code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </td>
 </tr>
 <tr>

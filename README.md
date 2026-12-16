@@ -1,16 +1,15 @@
 <div align="center">
-<img src="assets/header.svg" alt="Avraham Niazov — Full Stack Developer, AI and trading systems" width="100%"/>
+<img src="assets/header.svg" alt="Avraham Niazov, Technical Support &amp; Operations Engineer" width="100%"/>
 <br/>
 <img src="assets/terminal.svg" alt="Terminal: building tools that trade, ship and scale" width="100%"/>
 </div>
 
 <div align="center">
 
-**Backend developer, 2 years in production.** I build Python services and REST/WebSocket APIs with automated tests and CI,
-and ship LLM features behind secure serverless backends.
+Python developer with hands-on backend experience from the IDF's MAOF unit and from my own projects: REST APIs, load testing that led to performance fixes, automated testing and CI/CD. Looking for a Technical Support & Operations Engineer role.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/avraham-niazov-b9311725a)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aviniazov18@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aviniazov7@gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/aviniazov7)
 
 </div>
@@ -19,10 +18,9 @@ and ship LLM features behind secure serverless backends.
 
 ## 👨‍💻 About Me
 
-- Backend Developer in the IDF (Signal Corps): Python services, FastAPI, schema validation, versioned APIs, Pytest and Playwright test suites.
-- Builder of real products used by real people: a trading platform, Telegram bots, and a gift-tracking app.
-- Interested in fintech and crypto infrastructure: real-time data, reliability, and systems that don't break at 3 AM.
-- Open to Backend / Full-Stack roles in Israel (Tel Aviv, Ramat Gan, Petah Tikva, Herzliya).
+- Python Developer, IDF MAOF Unit (Atuda): FastAPI services, load tests, Pytest and Playwright tests, test automation script.
+- Founder of Trader System (TradeOS), a trading-journal platform with about 30 active users.
+- Open to Technical Support & Operations Engineer roles in Israel.
 
 ---
 
@@ -31,7 +29,7 @@ and ship LLM features behind secure serverless backends.
 <table>
 <tr>
 <td colspan="2" valign="top">
-<h3>🤖 <a href="https://github.com/aviniazov7/TradeOS">TradeOS</a> · Crypto Trading Journal</h3>
+<h3>🤖 <a href="https://github.com/aviniazov7/TradeOS">Trader System (TradeOS)</a> · Crypto Trading Journal</h3>
 <em>public, live</em>
 <br><br>
 Trading journal and analytics platform with auto-sync from major crypto exchanges, backtesting, risk management, and 8 LLM-powered features served through a Cloudflare Worker (rate limits, quotas, circuit breaker, XSS-safe output)
@@ -92,7 +90,7 @@ Translates global financial news (stocks, crypto, rates, commodities, macro) int
 </picture>
 </a>
 <br><br>
-Translates Truth Social posts to Hebrew and broadcasts them to subscribers; state kept outside git, PII-safe logs<br><br><strong>Stack:</strong> Python, GitHub Actions, 53 tests
+Translates Truth Social posts to Hebrew and broadcasts them to subscribers; state kept outside git, PII-safe logs<br><br><strong>Stack:</strong> TypeScript, Cloudflare Workers, Gemini with Workers AI fallback, 201 tests, 95% coverage
 </td>
 </tr>
 </table>

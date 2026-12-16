@@ -19,7 +19,7 @@ Python developer with hands-on backend experience from the IDF's MAOF unit and f
 ## 👨‍💻 About Me
 
 - Python Developer, IDF MAOF Unit (Atuda): FastAPI services, load tests, Pytest and Playwright tests, test automation script.
-- Founder of Trader System (TradeOS), a trading-journal platform with about 30 active users.
+- Developer of Trader System (TradeOS), a trading-journal platform with about 30 active users.
 - Open to Technical Support & Operations Engineer roles in Israel.
 
 ---

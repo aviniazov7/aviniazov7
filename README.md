@@ -10,7 +10,6 @@ I investigate software systems through APIs, logs and tests. I planned and wrote
 
 **Technical Support & Operations Engineer | Python, REST APIs, Load Testing, Logs**
 
-Open to Technical Support & Operations Engineer roles in Israel.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/avraham-niazov-b9311725a)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/aviniazov7)
@@ -25,7 +24,6 @@ Open to Technical Support & Operations Engineer roles in Israel.
 - Python and FastAPI: REST APIs, automated tests and system investigation
 - Load testing, unit testing, log analysis and CI/CD
 - Builder of TradeOS, a live trading-journal and analytics platform
-- Open to Technical Support & Operations roles in Israel
 
 ---
 

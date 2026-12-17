@@ -1,131 +1,49 @@
-<div align="center">
-<img src="assets/header.svg" alt="Avraham Niazov, Technical Support &amp; Operations Engineer" width="100%"/>
-<br/>
-<img src="assets/terminal.svg" alt="Terminal: building tools that trade, ship and scale" width="100%"/>
-</div>
+<img src="assets/header.svg" alt="Avraham Niazov, Technical Support & Operations Engineer" width="100%"/>
 
-<div align="center">
+# Hi, I'm Avraham
+
+**Technical Support & Operations Engineer** · Python · REST APIs · Load testing · Logs
 
 I investigate software systems through APIs, logs and tests. I planned and wrote load tests and unit tests for a production system, checked it under load and helped find bottlenecks. I also build TradeOS, a live trading-journal platform.
 
-**Technical Support & Operations Engineer | Python, REST APIs, Load Testing, Logs**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
+## Live products
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aviniazov7)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/aviniazov7)
-[![TradeOS](https://img.shields.io/badge/TradeOS-Live-0A84FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tradeoslive.web.app)
+- [TradeOS](https://tradeoslive.web.app) · trading journal and analytics platform with exchange sync, backtesting, risk management and AI features. [Source code](https://github.com/aviniazov7/TradeOS)
+- [Hebrew Finance News Bot](https://t.me/FinanceNewsHebBot) · global financial news translated into simple Hebrew with market-impact notes. [Source code](https://github.com/aviniazov7/hebrew-finance-news-bot)
 
-</div>
+## Currently building
 
----
+- TradeOS API and MCP access for journals, trades, balances and PnL
+- Better testing and system-health checks for my own products
+- Small automation tools around APIs, logs and trading workflows
 
-## 👨‍💻 About Me
+## Open source
+
+| Repo | What it is |
+| --- | --- |
+| [TradeOS](https://github.com/aviniazov7/TradeOS) | Trading journal and analytics platform, React, Firebase and Cloudflare Workers |
+| [notify-server](https://github.com/aviniazov7/notify-server) | Real-time notification server with FastAPI, WebSockets, Docker and 31 tests |
+| [event-gift-tracker](https://github.com/aviniazov7/event-gift-tracker) | Event gift tracking with Google OAuth, per-user data isolation and stats |
+| [hebrew-finance-news-bot](https://github.com/aviniazov7/hebrew-finance-news-bot) | Hebrew financial-news bot on Cloudflare Workers with LLM fallback and 62 tests |
+
+## What I do
 
 - Python and FastAPI: REST APIs, automated tests and system investigation
 - Load testing, unit testing, log analysis and CI/CD
-- Builder of TradeOS, a live trading-journal and analytics platform
+- Product building with React, Firebase, Cloudflare Workers and LLM APIs
+- Trading systems, automation and data workflows
 
----
+## Connect
 
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td colspan="2" valign="top">
-<h3>🤖 <a href="https://github.com/aviniazov7/TradeOS">Trader System (TradeOS)</a> · Crypto Trading Journal</h3>
-<em>public, live</em>
-<br><br>
-Trading journal and analytics platform with auto-sync from major crypto exchanges, backtesting, risk management, and 8 LLM-powered features served through a Cloudflare Worker (rate limits, quotas, circuit breaker, XSS-safe output)
-<br><br>
-<strong>Stack:</strong><br>
-<img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img alt="Firebase" src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-<img alt="Cloudflare Workers" src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
-<img alt="Groq" src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
-<img alt="Gemini" src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-<br><br>
-<a href="https://tradeoslive.web.app"><img alt="Live demo" src="https://img.shields.io/badge/Live_demo-0A84FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="https://github.com/aviniazov7/TradeOS"><img alt="Source code" src="https://img.shields.io/badge/Source_code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/aviniazov7/event-gift-tracker">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/cards/event-gift-tracker-dark.svg" />
-<source media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" srcset="assets/cards/event-gift-tracker-light.svg" />
-<img alt="event-gift-tracker" src="assets/cards/event-gift-tracker-light.svg" width="100%" />
-</picture>
-</a>
-<br><br>
-Tracks gifts given and received at events, with Google OAuth, per-user data isolation and stats<br><br><strong>Stack:</strong> Python, React, PostgreSQL, Docker, CI
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/aviniazov7/notify-server">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/cards/notify-server-dark.svg" />
-<source media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" srcset="assets/cards/notify-server-light.svg" />
-<img alt="notify-server" src="assets/cards/notify-server-light.svg" width="100%" />
-</picture>
-</a>
-<br><br>
-Real-time notification server: REST login issues a token that authenticates a WebSocket, with history, logout and token-redacted logs<br><br><strong>Stack:</strong> FastAPI, WebSockets, Pydantic, Docker, 31 tests
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/aviniazov7/hebrew-finance-news-bot">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/cards/hebrew-finance-news-bot-dark.svg" />
-<source media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" srcset="assets/cards/hebrew-finance-news-bot-light.svg" />
-<img alt="hebrew-finance-news-bot" src="assets/cards/hebrew-finance-news-bot-light.svg" width="100%" />
-</picture>
-</a>
-<br><br>
-Translates global financial news (stocks, crypto, rates, commodities, macro) into simple Hebrew with market-impact notes; subscribers join via /start. <a href="https://t.me/FinanceNewsHebBot">@FinanceNewsHebBot</a><br><br><strong>Stack:</strong> TypeScript, Cloudflare Workers + KV, Gemini with Workers AI fallback, CI, 62 tests, 90% coverage
-</td>
-</tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Backend & Cloud**
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
-**Testing & DevOps**
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-**Frontend & AI**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![LLM APIs](https://img.shields.io/badge/LLM_APIs-Groq_·_Gemini-8A2BE2?style=for-the-badge)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
-
-</div>
-
----
-
-## 📈 Outside of Code
-
-I'm an active trader, which is where most of my project ideas come from.
-
-<div align="center">
-<img src="assets/footer.svg" alt="Terminal: thanks for visiting" width="100%"/>
-</div>
+- LinkedIn: [in/aviniazov7](https://www.linkedin.com/in/aviniazov7)
+- X: [@aviniazov7](https://x.com/aviniazov7)
+- Website: [tradeoslive.web.app](https://tradeoslive.web.app)

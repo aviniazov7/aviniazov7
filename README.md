@@ -11,7 +11,7 @@ I investigate software systems through APIs, logs and tests. I planned and wrote
 **Technical Support & Operations Engineer | Python, REST APIs, Load Testing, Logs**
 
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/avraham-niazov-b9311725a)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aviniazov7)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/aviniazov7)
 [![TradeOS](https://img.shields.io/badge/TradeOS-Live-0A84FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tradeoslive.web.app)
 

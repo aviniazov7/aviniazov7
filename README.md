@@ -1,4 +1,4 @@
-<img src="assets/header-professional.svg" alt="Avraham Niazov, Technical Support & Operations Engineer" width="100%"/>
+<img src="assets/header-animated.svg" alt="Avraham Niazov, Technical Support & Operations Engineer" width="100%"/>
 
 # Hi, I'm Avraham
 

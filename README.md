@@ -6,11 +6,13 @@
 
 <div align="center">
 
-Python developer with hands-on backend experience from the IDF's MAOF unit and from my own projects: REST APIs, load testing that led to performance fixes, automated testing and CI/CD. Looking for a Technical Support & Operations Engineer role.
+I investigate software systems through APIs, logs and tests. I planned and wrote load tests and unit tests for a production system, checked it under load and helped find bottlenecks. I also build TradeOS, a live trading-journal platform.
+
+**Technical Support & Operations Engineer | Python, REST APIs, Load Testing, Logs**
+
+Open to Technical Support & Operations Engineer roles in Israel.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/avraham-niazov-b9311725a)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aviniazov7@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/aviniazov7)
 
 </div>
 
@@ -18,9 +20,10 @@ Python developer with hands-on backend experience from the IDF's MAOF unit and f
 
 ## 👨‍💻 About Me
 
-- Python Developer, IDF MAOF Unit (Atuda): FastAPI services, load tests, Pytest and Playwright tests, test automation script.
-- Developer of Trader System (TradeOS), a trading-journal platform with about 30 active users.
-- Open to Technical Support & Operations Engineer roles in Israel.
+- Python and FastAPI: REST APIs, automated tests and system investigation
+- Load testing, unit testing, log analysis and CI/CD
+- Builder of TradeOS, a live trading-journal and analytics platform
+- Open to Technical Support & Operations roles in Israel
 
 ---
 
@@ -81,17 +84,6 @@ Real-time notification server: REST login issues a token that authenticates a We
 <br><br>
 Translates global financial news (stocks, crypto, rates, commodities, macro) into simple Hebrew with market-impact notes; subscribers join via /start. <a href="https://t.me/FinanceNewsHebBot">@FinanceNewsHebBot</a><br><br><strong>Stack:</strong> TypeScript, Cloudflare Workers + KV, Gemini with Workers AI fallback, CI, 62 tests, 90% coverage
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/aviniazov7/trump-telegram-bot">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/cards/trump-telegram-bot-dark.svg" />
-<source media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" srcset="assets/cards/trump-telegram-bot-light.svg" />
-<img alt="trump-telegram-bot" src="assets/cards/trump-telegram-bot-light.svg" width="100%" />
-</picture>
-</a>
-<br><br>
-Translates Truth Social posts to Hebrew and broadcasts them to subscribers; state kept outside git, PII-safe logs<br><br><strong>Stack:</strong> TypeScript, Cloudflare Workers, Gemini with Workers AI fallback, 201 tests, 95% coverage
-</td>
 </tr>
 </table>
 
@@ -104,7 +96,6 @@ Translates Truth Social posts to Hebrew and broadcasts them to subscribers; stat
 **Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **Backend & Cloud**
@@ -123,11 +114,9 @@ Translates Truth Social posts to Hebrew and broadcasts them to subscribers; stat
 
 **Frontend & AI**
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![LLM APIs](https://img.shields.io/badge/LLM_APIs-Groq_·_Gemini-8A2BE2?style=for-the-badge)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
-![Grok](https://img.shields.io/badge/Grok-000000?style=for-the-badge)
 
 </div>
 
